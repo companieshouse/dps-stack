@@ -6,7 +6,7 @@ terraform {
   required_providers {
     aws = {
       source  = "hashicorp/aws"
-      version = ">= 5.37.0, < 6.74.1"
+      version = ">= 5.37.0, < 6.75.1"
     }
     cloudinit = {
       source  = "hashicorp/cloudinit"
